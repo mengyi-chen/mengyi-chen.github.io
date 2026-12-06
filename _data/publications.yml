@@ -1,5 +1,12 @@
 main:
 
+  - title: "Linking Information Entropy to Atomistic Thermodynamics by Dynamically Coarse-Graining Graph Latent Representations"
+    authors: <strong>Mengyi Chen*</strong>, Xintian Wang*, Zihan Zhang*, Qianxiao Li, Peichen Zhong
+    conference_short: arXiv
+    conference: arXiv preprint arXiv:2611.39626, 2026.
+    pdf: https://arxiv.org/abs/2611.39626
+    image: ./assets/img/pubs/2611.39626.png
+
   - title: "Learning Ab Initio Phase-Field Models"
     authors: <strong>Mengyi Chen</strong>, Peichen Zhong, Zihan Zhang, Qianxiao Li
     conference_short: arXiv

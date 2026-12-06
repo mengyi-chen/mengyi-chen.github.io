@@ -18,7 +18,8 @@ I am especially drawn to problems where machine learning can lead to real scient
 
 ## News
 
-- 📅 **[Nov. 2026]** Will attend [RSC FIRST 2026: AI in Chemistry](https://www.rscfirst.org.cn/) in Xiamen, China.
+- 📄 **[Dec. 2026]** New preprint: [Linking information entropy to atomistic thermodynamics by dynamically coarse-graining graph latent representations](https://arxiv.org/abs/2611.39626) (EntroVAMP).
+- 🎤 **[Nov. 2026]** Presented *EntroVAMP*, which computes material entropy directly from molecular dynamics, at [RSC FIRST 2026: AI in Chemistry](https://www.rscfirst.org.cn/) in Xiamen, China.
 - 📄 **[Oct. 2026]** New preprint: [Learning ab initio phase-field models](https://arxiv.org/abs/2610.01432). Check out our [project page](https://mlds-nus.github.io/ab-initio-phase-field-models/)!
 - 📄 **[Jun. 2026]** New preprint: [Interfacial melting as a thermodynamic indicator of solid-state synthesizability](https://arxiv.org/abs/2606.22885).
 - 🎤 **[Jun. 2026]** Gave a talk on *Scalable Learning of Macroscopic Stochastic Dynamics* at [AI4X-Accelerate 2026](https://ai4x.cc/) in Singapore.
